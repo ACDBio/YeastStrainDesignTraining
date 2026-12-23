@@ -1,4 +1,4 @@
-A learning sandbox project covering a fast computational strain design for heterologous psilocybin production in *Saccharomyces cerevisiae* using genome-scale metabolic modeling (COBRApy) 
+A learning project covering a fast computational strain design for heterologous psilocybin production in *Saccharomyces cerevisiae* using genome-scale metabolic modeling (COBRApy) 
 inspired by the works by Milne N et al., 2020 [PMID: 32224264]; Janevska, S et al., 2024 [PMID: 39487767].
 
 ## Summary
