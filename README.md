@@ -73,7 +73,7 @@ Exactly these genes were deleted by Janevska et al., 2024 [PMID: 39487767], alon
   Consensus across methods is narrow: only `ADO1`, `SER1`, `SER2`, `SHM2` are supported by two
   methods (all `up`). Enrichment therefore largely reflects the FSEOF-derived gene set, not a
   method-agnostic consensus.
-- **Literature discrepancy for `ADO1`.** `ADO1` is `up` in this analysis, whereas published
+- **Literature discrepancy for `ADO1`**. `ADO1` is `up` in this analysis, whereas published
   SAM-pool engineering in *S. cerevisiae* used `ADO1` deletion (with `SAM2` overexpression).
   The direction of intervention should be validated rather than taken literally from the
   method call.
