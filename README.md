@@ -3,7 +3,7 @@ inspired by the works by [Milne N et al., 2020](https://pmc.ncbi.nlm.nih.gov/art
 
 ## Summary
 The project covers integration of a 5-step heterologous psilocybin biosynthesis pathway into yeast-GEM and application of fast, and application of FBA-based screening methods ([FSEOF by Choi et al., 2010](https://pubmed.ncbi.nlm.nih.gov/20348305/), [FluxRETAP by Czajka J et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40848245/), naive BFS-based KO candidate discovery) to generate overexpression (OE) and knockout (KO) candidates.    
-  - **ARO1/ARO2** were among the top OE targets and **ARO8/ARO9/BNA2** - among the KO targets — both consistent with published experimental strain improvements in psilocybin-producing yeast.     
+  - `**ARO1/ARO2**` were among the top OE targets and `**ARO8/ARO9/BNA2**` - among the KO targets — both consistent with published experimental strain improvements in psilocybin-producing yeast.     
   - The analysis also suggested the **SAM** axis as a potential OE target - an untested optimization hypothesis for the methylation-heavy final steps of the pathway.    
 
 ## Methods
@@ -43,7 +43,7 @@ The metabolic model is treated as a **bipartite graph** (metabolites ↔ reactio
 The detailed results of the BFS-based screening are reported in ko_starting_metab_competitors.tsv. FSEOF OE results filtered for monotonicity - in overexpression_targets_fseof_strict.xlsx, fluxRETAP overexpression and downregulation results - in fluxretap_downreg.tsv and fluxretap_upreg.tsv.
 The brief summary  of the  prioritized OE and KO targets (for which standard gene names were available) using different methods - in summary_annotated.xlsx.
 
-- **4 genes (ADO1, SER1, SER2, SHM2)** were prioritized as OE targets by both FSEOF and FluxRETAP.     
+- **4 genes (`ADO1`, `SER1`, `SER2`, `SHM2`)** were prioritized as OE targets by both FSEOF and FluxRETAP.     
 Three of these (SER1/2, SHM2) form the serine → one-carbon → methionine → SAM axis, directly supplying the methyl donor for PsiM's two methylations; ADO1 supports the adenylate/ATP pool required by PsiK and SAM synthetases. ADO1 is also involved in SAM regulation [PMID: 38658521], although literature evidence suggests that its KO results in an increase in SAM, not OE. Notably, three of the four consensus genes (SER1, SER2, SHM2) act upstream of SAM - at the serine / one-carbon entry point - rather than at the SAM synthetases themselves (SAM1/2, supported only by fseof_oe). This is consistent with serine feeding both the one-carbon → SAM axis (for PsiM) and tryptophan biosynthesis via TRP5 (for PsiD), and suggests the FBA-prioritized bottleneck is one-carbon supply rather than SAM synthesis per se.
 
 > <sub>Engineering the SAM supply is a well-established strategy for methylated products in both E. coli and S. cerevisiae — e.g. creatine (SAM2 OE + ATP regeneration in [Sheng Y et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40396566/)), N-methylanthranilate (sahH co-expression in [Walter T et al., 2020](https://pubmed.ncbi.nlm.nih.gov/32521697/)), 
@@ -56,9 +56,9 @@ Exactly these genes were deleted by [Janevska et al., 2024](https://pubmed.ncbi.
 
 - When all prioritized targets were tested for enrichment (independent of their effect direction), the strongest enrichment signals fell into
 
-  - **Pentose phosphate pathway / NADPH (KEGG PPP 16/27, GO NADP metabolic process 10/17, GO pentose-phosphate shunt 11/14)**,
-  - **Aromatic amino acid / tryptophan biosynthesis (KEGG Phe/Tyr/Trp 12/17, GO aromatic AA family biosynthetic 8/12)**,
-  - **Cysteine/methionine and one-carbon metabolism (KEGG 10/38, One carbon pool by folate)**.
+  - **`Pentose phosphate pathway / NADPH` (KEGG PPP 16/27, GO NADP metabolic process 10/17, GO pentose-phosphate shunt 11/14)**,
+  - **`Aromatic amino acid / tryptophan biosynthesis` (KEGG Phe/Tyr/Trp 12/17, GO aromatic AA family biosynthetic 8/12)**,
+  - **`Cysteine/methionine and one-carbon metabolism` (KEGG 10/38, One carbon pool by folate)**.
 
 ## Limitations
 > <sub>
