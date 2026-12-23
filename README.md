@@ -37,10 +37,16 @@ The metabolic model is treated as a **bipartite graph** (metabolites ↔ reactio
 
 ### 5. Enrichment analysis
 
-We used gseapy to perform an enrichment analysis for different subsets of the prioritized genes using KEGG and GO Biological process libraries.
+GSEApy to perform an enrichment analysis for different subsets of the prioritized genes using KEGG and GO Biological process libraries.
 
 ## Key results
-The detailed results of the BFS-based screening are reported in ko_starting_metab_competitors.tsv. FSEOF OE results filtered for monotonicity - in overexpression_targets_fseof_strict.xlsx, fluxretap overexpression and downregulation results - in fluxretap_downreg.tsv and fluxretap_upreg.tsv.
-The brief summary  of the  prioritized OE and KO targets using different methods is in summary_annotated.xlsx.
+The detailed results of the BFS-based screening are reported in ko_starting_metab_competitors.tsv. FSEOF OE results filtered for monotonicity - in overexpression_targets_fseof_strict.xlsx, fluxRETAP overexpression and downregulation results - in fluxretap_downreg.tsv and fluxretap_upreg.tsv.
+The brief summary  of the  prioritized OE and KO targets (for which standard gene names were available) using different methods - in summary_annotated.xlsx.
+
+**4 genes (ADO1, SER1, SER2, SHM2)** were prioritized as OE targets by both FSEOF and FluxRETAP.     
+Three of these (SER1/2, SHM2) form the serine → one-carbon → methionine → SAM axis, directly supplying the methyl donor for PsiM's two methylations; ADO1 supports the adenylate/ATP pool required by PsiK and SAM synthetases.    
+
+Engineering the SAM supply is a well-established strategy for methylated products in both E. coli and S. cerevisiae — e.g. creatine (SAM2 OE + ATP regeneration in Sheng Y et al., 2025 [PMID: 40396566]), N-methylanthranilate (sahH co-expression in Walter T et al., 2020 [PMID: 32521697]), 
+melatonin (SAM cycle + ATP regeneration in Han J et al., 2026 [PMID: 42716400]), bicavein/ferulic acid in yeast (MET3/14/16 OE in Zhang X et al, 2026 [PMID: 41933971]), and FAME in yeast (ADO1 deletion + SAM2 OE in Wang L et al., 2024 [PMID: 38658521]). The FBA-prioritized modules here match those published targets, supporting the biological plausibility of the result.
 
 
