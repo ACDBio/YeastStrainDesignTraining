@@ -1,4 +1,4 @@
-A learning project covering a fast computational strain design for heterologous psilocybin production in *Saccharomyces cerevisiae* using genome-scale metabolic modeling (COBRApy) 
+A learning sandbox project covering a fast computational strain design for heterologous psilocybin production in *Saccharomyces cerevisiae* using genome-scale metabolic modeling (COBRApy) 
 inspired by the works by Milne N et al., 2020 [PMID: 32224264]; Janevska, S et al., 2024 [PMID: 39487767].
 
 ## Summary
@@ -44,7 +44,7 @@ The detailed results of the BFS-based screening are reported in ko_starting_meta
 The brief summary  of the  prioritized OE and KO targets (for which standard gene names were available) using different methods - in summary_annotated.xlsx.
 
 - **4 genes (ADO1, SER1, SER2, SHM2)** were prioritized as OE targets by both FSEOF and FluxRETAP.     
-Three of these (SER1/2, SHM2) form the serine → one-carbon → methionine → SAM axis, directly supplying the methyl donor for PsiM's two methylations; ADO1 supports the adenylate/ATP pool required by PsiK and SAM synthetases.    
+Three of these (SER1/2, SHM2) form the serine → one-carbon → methionine → SAM axis, directly supplying the methyl donor for PsiM's two methylations; ADO1 supports the adenylate/ATP pool required by PsiK and SAM synthetases. ADO1 is also involved in SAM regulation [PMID: 38658521], although literature evidence suggests that its KO results in an increase in SAM, not OE. Notably, three of the four consensus genes (SER1, SER2, SHM2) act upstream of SAM - at the serine / one-carbon entry point - rather than at the SAM synthetases themselves (SAM1/2, supported only by fseof_oe). This is consistent with serine feeding both the one-carbon → SAM axis (for PsiM) and tryptophan biosynthesis via TRP5 (for PsiD), and suggests the FBA-prioritized bottleneck is one-carbon supply rather than SAM synthesis per se.
 
 > <sub>Engineering the SAM supply is a well-established strategy for methylated products in both E. coli and S. cerevisiae — e.g. creatine (SAM2 OE + ATP regeneration in Sheng Y et al., 2025 [PMID: 40396566]), N-methylanthranilate (sahH co-expression in Walter T et al., 2020 [PMID: 32521697]), 
 melatonin (SAM cycle + ATP regeneration in Han J et al., 2026 [PMID: 42716400]), bicavein/ferulic acid in yeast (MET3/14/16 OE in Zhang X et al, 2026 [PMID: 41933971]), and FAME in yeast (ADO1 deletion + SAM2 OE in Wang L et al., 2024 [PMID: 38658521]). The FBA-prioritized modules here match those published targets, supporting the biological plausibility of the result.</sub>
@@ -61,3 +61,24 @@ Exactly these genes were deleted by Janevska et al., 2024 [PMID: 39487767], alon
   - **Cysteine/methionine and one-carbon metabolism (KEGG 10/38, One carbon pool by folate)**.
 
 ## Limitations
+> <sub>
+> **Scope of the summary.** `summary_annotated.xlsx` is a host-gene prioritization layer only.
+> Heterologous psilocybin pathway genes (PsiD/H/K/M) are excluded by design. FBA fluxes,
+> yield/growth metrics, medium and constraint definitions are part of the full pipeline in
+> this repository and are not reproduced in the summary table.
+> </sub>
+
+- **Method dominance.** The prioritized list is dominated by `fseof_oe` (up); `fluxretap`
+  contributes both up and down calls, and `ko_bfs_depth1` contributes only `ARO8`/`ARO9` (down).
+  Consensus across methods is narrow: only `ADO1`, `SER1`, `SER2`, `SHM2` are supported by two
+  methods (all `up`). Enrichment therefore largely reflects the FSEOF-derived gene set, not a
+  method-agnostic consensus.
+- **Literature discrepancy for `ADO1`.** `ADO1` is `up` in this analysis, whereas published
+  SAM-pool engineering in *S. cerevisiae* used `ADO1` deletion (with `SAM2` overexpression).
+  The direction of intervention should be validated rather than taken literally from the
+  method call.
+- **Prioritization, not validation.** Genes listed here are FBA-prioritized hypotheses. They
+  have not been validated experimentally and do not by themselves demonstrate improved
+  psilocybin production or reproduction of Milne et al.
+- **BFS depth > 1** was implemented but only tested at depth=1. Running at depth ≥ 2 requires careful curation of `excluded_expansion_metabolite_ids` (hub metabolites) to avoid combinatorial explosion.
+- 
