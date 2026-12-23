@@ -52,4 +52,7 @@ melatonin (SAM cycle + ATP regeneration in Han J et al., 2026 [PMID: 42716400]),
 - 4 genes were prioritized as KO targets using the simple BFS-based method. Of them, **ARO8** and **ARO9** were predicted to not result in growth reduction below 80% of maximal growth. In S. cerevisiae, l-tryptophan is deaminated to indole-3-pyruvic acid by these aminotransferases.
 Exactly these genes were deleted by Janevska et al., 2024 [PMID: 39487767], along with BNA2, yielding in a fivefold increase of psilocybin titre. They also deleted ARO8/9 orthologs in *Aspergillus nidulans* resulting in resulted in a 10-fold increased psilocybin production.
 
+- Another 51 targets were identified with FSEOF as overexpressio candidates, and 12 OE and KO targets - with FluxRETAP.
+
+- When all prioritized targets were tested for enrichment (independent of their effect direction), the strongest enrichment signals fell into **Pentose phosphate pathway / NADPH (KEGG PPP 16/27, GO NADP metabolic process 10/17, GO pentose-phosphate shunt 11/14)**, **Aromatic amino acid / tryptophan biosynthesis (KEGG Phe/Tyr/Trp 12/17, GO aromatic AA family biosynthetic 8/12)**, **Cysteine/methionine and one-carbon metabolism (KEGG 10/38, One carbon pool by folate)**.
 
