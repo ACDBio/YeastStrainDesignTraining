@@ -62,7 +62,7 @@ Exactly these genes were deleted by Janevska et al., 2024 [PMID: 39487767], alon
 
 ## Limitations
 > <sub>
-> **Scope of the summary.** `summary_annotated.xlsx` is a host-gene prioritization layer only.
+> Scope of the summary: `summary_annotated.xlsx` is a host-gene prioritization layer only.
 > Heterologous psilocybin pathway genes (PsiD/H/K/M) are excluded by design. FBA fluxes,
 > yield/growth metrics, medium and constraint definitions are part of the full pipeline in
 > this repository and are not reproduced in the summary table.
@@ -81,4 +81,3 @@ Exactly these genes were deleted by Janevska et al., 2024 [PMID: 39487767], alon
   have not been validated experimentally and do not by themselves demonstrate improved
   psilocybin production or reproduction of Milne et al.
 - **BFS depth > 1** was implemented but only tested at depth=1. Running at depth ≥ 2 requires careful curation of `excluded_expansion_metabolite_ids` (hub metabolites) to avoid combinatorial explosion.
-- 
