@@ -1,0 +1,5 @@
+	gene_id	gene_name	depth	affected_reactions	subsystems	precursor_derived_metabolites_consumed	growth_wt	growth_ko	growth_ratio	lethal	status	standard_gene_name
+0	YOL097C		1	['r_1057']	['tRNA metabolism']	['s_1048']	0.0811002673566533	0.0	0.0	True	optimal	WRS1
+1	YJR078W		1	['r_0694']	['Tryptophan metabolism']	['s_1048']	0.0811002673566533	4.5637807047126846e-14	5.627331269627782e-13	True	optimal	BNA2
+2	YHR137W		1	['r_2118']	['Phenylalanine, tyrosine and tryptophan biosynthesis']	['s_1048']	0.0811002673566533	0.081100240560502	0.9999996695923186	False	optimal	ARO9
+3	YGL202W		1	['r_1056']	['Phenylalanine, tyrosine and tryptophan biosynthesis']	['s_1048']	0.0811002673566533	0.0811002673566533	1.0	False	optimal	ARO8
