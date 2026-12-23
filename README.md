@@ -56,8 +56,8 @@ Exactly these genes were deleted by Janevska et al., 2024 [PMID: 39487767], alon
 
 - When all prioritized targets were tested for enrichment (independent of their effect direction), the strongest enrichment signals fell into
 
-  > **Pentose phosphate pathway / NADPH (KEGG PPP 16/27, GO NADP metabolic process 10/17, GO pentose-phosphate shunt 11/14)**,
-  > **Aromatic amino acid / tryptophan biosynthesis (KEGG Phe/Tyr/Trp 12/17, GO aromatic AA family biosynthetic 8/12)**,
-  > **Cysteine/methionine and one-carbon metabolism (KEGG 10/38, One carbon pool by folate)**.
+  - **Pentose phosphate pathway / NADPH (KEGG PPP 16/27, GO NADP metabolic process 10/17, GO pentose-phosphate shunt 11/14)**,
+  - **Aromatic amino acid / tryptophan biosynthesis (KEGG Phe/Tyr/Trp 12/17, GO aromatic AA family biosynthetic 8/12)**,
+  - **Cysteine/methionine and one-carbon metabolism (KEGG 10/38, One carbon pool by folate)**.
 
 ## Limitations
