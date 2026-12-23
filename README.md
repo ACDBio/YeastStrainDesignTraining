@@ -1,5 +1,5 @@
 A learning project covering a fast computational strain design for heterologous psilocybin production in *Saccharomyces cerevisiae* using genome-scale metabolic modeling (COBRApy) 
-inspired by the works by Milne N et al., 2020 [PMID: 32224264]; Janevska, S et al., 2024 [PMID: 39487767].
+inspired by the works by Milne N et al., 2020 [PMID: 32224264](https://pmc.ncbi.nlm.nih.gov/articles/PMC7232020/); Janevska, S et al., 2024 [PMID: 39487767](https://pubmed.ncbi.nlm.nih.gov/39487767/).
 
 ## Summary
 The project covers integration of a 5-step heterologous psilocybin biosynthesis pathway into yeast-GEM and application of fast, and application of FBA-based screening methods (FSEOF by Choi et al., 2010 [PMID: 20348305], FluxRETAP by Czajka J et al., 2025 [PMID: 40848245], BFS-based KO candidate discovery) to generate overexpression (OE) and knockout (KO) candidates.    
@@ -81,3 +81,5 @@ Exactly these genes were deleted by Janevska et al., 2024 [PMID: 39487767], alon
   have not been validated experimentally and do not by themselves demonstrate improved
   psilocybin production or reproduction of Milne et al.
 - **BFS depth > 1** was implemented but only tested at depth=1. Running at depth ≥ 2 requires careful curation of `excluded_expansion_metabolite_ids` (hub metabolites) to avoid combinatorial explosion.
+- **RIC1 and other regulatory targets** are invisible to FBA-based methods by design. Complementary approaches would be needed to capture non-metabolic engineering targets.
+
